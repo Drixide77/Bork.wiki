@@ -1,5 +1,3 @@
-Welcome to the Bork wiki!
-
 Bork is a small project created as part of the [Master in Videogame Design and Development of the UPC School of Professional and Executive Development in Barcelona, Spain](http://www.talent.upc.edu/ing/professionals/presentacio/codi/201200/video-game-design-development/).
 
 It's a text adventure based of [Zork](https://en.wikipedia.org/wiki/Zork). It's coded in C++ using only basic libraries.

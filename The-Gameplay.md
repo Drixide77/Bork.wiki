@@ -1,5 +1,12 @@
-Work in progress! Sorry for your inconvenience! 
+In Bork, you describe your actions through text commands.
 
-Here's a happy quokka for consolation!
+You can:
 
-![Just look at this happy fella](https://s-media-cache-ak0.pinimg.com/736x/ba/14/13/ba1413d7b9e2aed10e092260e60a311a.jpg)
+* **Look** at your surroundings or at certain things.
+* **Take** those things from the floor.
+* **Drop** them from your inventory.
+* **Equip** and unequip weapons and armor.
+* **Place** items inside containers.
+* Move (**go**) in four directions.
+* **Open** locked doors and containers if you hold the proper key.
+* **Quit** the game.

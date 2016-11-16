@@ -1,5 +1,9 @@
-Work in progress! Sorry for your inconvenience! 
+_"You awaken inside a dark prison cell_
 
-Here's a happy quokka for consolation!
+_without any memory of how you got in_
 
-![Just look at this happy fella](https://s-media-cache-ak0.pinimg.com/736x/ba/14/13/ba1413d7b9e2aed10e092260e60a311a.jpg)
+_there. Guards don't seem to be around,_
+
+_so you try to work your way out of the_
+
+_mysterious prison."_
